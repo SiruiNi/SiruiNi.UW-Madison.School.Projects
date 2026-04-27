@@ -1,0 +1,44 @@
+/* menu style rules: */
+
+body
+{
+    font-family: "Arial", sans-serif;
+}
+
+h1
+{
+    color: red;
+    font-weight: bold;
+}
+
+h2
+{
+    color: black;
+}
+
+li
+{
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    list-style-type: disc;
+    color: red;
+}
+a {
+    color: red;
+}
+small {
+    color: black;
+    font-weight: bold;
+}
+
+img{
+    float: right;
+}
+
+#topimage{
+    float: none;
+    border-color: black;
+    border-width: 1px;
+    border-style: solid;
+}
+

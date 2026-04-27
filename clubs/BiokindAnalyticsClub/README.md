@@ -1,0 +1,2 @@
+# BioKind Analytics Club
+This repository contains the 2025 and 2026 BioKind Analytics projects completed in partnership with the Boys & Girls Clubs of Dane County (BGCDC). The project focuses on analyzing data patterns across BGCDC branches and school-based programs using organizational data. I explore trends in attendance by location, time, school district, and demographic factors to generate practical insights that can support program planning and community impact.
